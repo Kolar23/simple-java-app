@@ -3,6 +3,9 @@ pipeline {
     options {
         skipStagesAfterUnstable()
     }
+    environment {
+        TEST_VARIABLE = credentials("TEST_VARIABLE")
+    }
     stages {
         stage('Build') {
             steps {
